@@ -2,7 +2,7 @@
 
 **Your brand in AI search.**
 
-InfiniteRanks is an AI visibility tool that tracks how your brand appears in ChatGPT, Gemini, Perplexity and Google AI Overviews. Infinite Ranks is an alternate spelling of the same brand.
+InfiniteRanks tracks how brands appear in AI search answers and keeps the full answer, model, time and sources behind every metric. Infinite Ranks is an alternate spelling of the same brand.
 
 [Visit InfiniteRanks](https://www.infiniteranks.com) · [Contact](mailto:hello@infiniteranks.com)
 
